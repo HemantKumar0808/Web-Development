@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <svg width="111" height="30" viewBox="0 0 111 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M105.062 14.2806L110.999 16.5986C110.393 18.7746 108.664 20.5706 106.343 21.7386L100.894 18.5976L105.062 14.2806ZM91.0031 20.8826H94.4081L100.124 16.8966L100.294 24.3606H105.062V0.0285645H100.462L95.1631 4.80656L90.9971 0.0285645H85.9051V24.3606H91.0031V20.8826ZM66.9721 18.8876L70.8341 14.2806L66.9721 9.67356V18.8876ZM62.6491 18.1696L73.7091 0.0285645H68.3621L58.0721 16.4986L47.7481 0.0285645H42.4011L53.4951 18.1696V24.3606H58.0721V18.1696H62.6491ZM44.9781 11.5196L40.5531 16.9006L36.1081 11.5196H44.9781ZM35.1401 24.3606L40.5531 16.9006L35.1401 9.42856V24.3606ZM41.0981 18.5986L46.5111 11.1266H38.6411L35.1401 16.9006L41.0981 18.5986ZM28.4491 0.0285645L18.6571 24.3606H25.0801L26.3401 21.1726H34.7961L36.0561 24.3606H43.4881L33.7321 0.0285645H28.4491ZM30.5211 12.6246L32.7661 17.2886H28.2891L30.5211 12.6246ZM16.4431 8.99056V9.67356H11.0431V24.3606H16.4431V14.2806L21.8921 24.3606H27.5921L21.0081 12.6246L27.0681 0.0285645H21.3681L16.4431 8.99056ZM8.54307 0.0285645H3.14307V24.3606H8.54307V0.0285645Z" fill="#E50914"/>
+                </svg>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-link active">Home</a>
+                <a href="#" class="nav-link">TV Shows</a>
+                <a href="#" class="nav-link">Movies</a>
+                <a href="#" class="nav-link">New & Popular</a>
+                <a href="#" class="nav-link">My List</a>
+            </nav>
+            <div class="header-right">
+                <button class="search-btn">🔍</button>
+                <span class="profile-icon">👤</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: url('https://image.tmdb.org/t/p/original/hD2q3C5pzftKrbq3P08wDbxX3jV.jpg'); background-size: cover; background-position: center;">
+        <div class="hero-content">
+            <h1 class="hero-title">Stranger Things</h1>
+            <div class="hero-buttons">
+                <button class="btn btn-play">▶ Play</button>
+                <button class="btn btn-info">ℹ More Info</button>
+            </div>
+            <p class="hero-description">
+                When a young boy vanishes, a small town uncovers a mystery involving secret experiments, 
+                terrifying supernatural forces and one strange little girl.
+            </p>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Content Rows -->
+    <main class="content">
+        <!-- Trending Now -->
+        <section class="row">
+            <h2 class="row-title">Trending Now</h2>
+            <div class="row-content" data-row="1">
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4i61RJ6xGTIIzw1.jpg" alt="Dune" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Dune</h3>
+                        <p>Sci-Fi • 2021</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/1UkbPQspPbq1FPbfp8D13s8SfBV.jpg" alt="Spider-Man: No Way Home" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Spider-Man: No Way Home</h3>
+                        <p>Action • 2021</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/5P8SmMzSNYikXpxil6BYzJ16611.jpg" alt="The Batman" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>The Batman</h3>
+                        <p>Action • 2022</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg" alt="Top Gun: Maverick" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Top Gun: Maverick</h3>
+                        <p>Action • 2022</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg" alt="Black Panther: Wakanda Forever" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Black Panther: Wakanda Forever</h3>
+                        <p>Action • 2022</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/sv1xJUazXeYqALzczSZ3O6nkH75.jpg" alt="Avatar: The Way of Water" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Avatar: The Way of Water</h3>
+                        <p>Sci-Fi • 2022</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg" alt="Glass Onion" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Glass Onion</h3>
+                        <p>Mystery • 2022</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/nlCHUWjY9XWbuEUQauCBgnY8ymF.jpg" alt="Everything Everywhere All at Once" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Everything Everywhere All at Once</h3>
+                        <p>Comedy • 2022</p>
+                    </div>
+                </div>
+            </div>
+            <button class="scroll-btn scroll-right" data-row="1">▶</button>
+            <button class="scroll-btn scroll-left" data-row="1" style="display: none;">◀</button>
+        </section>
+
+        <!-- Popular on Netflix -->
+        <section class="row">
+            <h2 class="row-title">Popular on Netflix</h2>
+            <div class="row-content" data-row="2">
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/hD2q3C5pzftKrbq3P08wDbxX3jV.jpg" alt="Stranger Things" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Stranger Things</h3>
+                        <p>Sci-Fi • 4 Seasons</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/jJ8TnHvWHaVadW5JJexP85a43Sd.jpg" alt="Wednesday" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Wednesday</h3>
+                        <p>Comedy • 1 Season</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/6Lw54zxm4BAkW04GtPyK8e41Fmb.jpg" alt="The Crown" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>The Crown</h3>
+                        <p>Drama • 5 Seasons</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/9yxep7oJdkj3Pla9TD9gKflRApY.jpg" alt="The Witcher" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>The Witcher</h3>
+                        <p>Fantasy • 3 Seasons</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/yGNnjoIGOdQy3douq60tULY8teK.jpg" alt="Squid Game" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Squid Game</h3>
+                        <p>Thriller • 1 Season</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/gX8SYlnL9ZznfZwEH4KJUePBFUM.jpg" alt="Bridgerton" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Bridgerton</h3>
+                        <p>Drama • 2 Seasons</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/m3tdSyl11fhgV4gjyQ2TlON8TzE.jpg" alt="The Sandman" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>The Sandman</h3>
+                        <p>Fantasy • 1 Season</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/8uVKdH2kwWQFMbDRSQQeEkf7yoU.jpg" alt="Dark" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Dark</h3>
+                        <p>Sci-Fi • 3 Seasons</p>
+                    </div>
+                </div>
+            </div>
+            <button class="scroll-btn scroll-right" data-row="2">▶</button>
+            <button class="scroll-btn scroll-left" data-row="2" style="display: none;">◀</button>
+        </section>
+
+        <!-- Top Rated -->
+        <section class="row">
+            <h2 class="row-title">Top Rated</h2>
+            <div class="row-content" data-row="3">
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/tmU7GeKVybMWFButWEGl2M4GeiP.jpg" alt="The Shawshank Redemption" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>The Shawshank Redemption</h3>
+                        <p>⭐ 9.3/10</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg" alt="The Godfather" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>The Godfather</h3>
+                        <p>⭐ 9.2/10</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg" alt="The Dark Knight" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>The Dark Knight</h3>
+                        <p>⭐ 9.0/10</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg" alt="Pulp Fiction" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Pulp Fiction</h3>
+                        <p>⭐ 8.9/10</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZpofvsn2B9Jz3z9.jpg" alt="Forrest Gump" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Forrest Gump</h3>
+                        <p>⭐ 8.8/10</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg" alt="The Matrix" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>The Matrix</h3>
+                        <p>⭐ 8.7/10</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/bnc7rdlSYsMMYzSnApaK8qMrBzb.jpg" alt="Inception" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Inception</h3>
+                        <p>⭐ 8.8/10</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/hEpWvX6Bp79eLxY1kX5ZZJcme5U.jpg" alt="Interstellar" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Interstellar</h3>
+                        <p>⭐ 8.6/10</p>
+                    </div>
+                </div>
+            </div>
+            <button class="scroll-btn scroll-right" data-row="3">▶</button>
+            <button class="scroll-btn scroll-left" data-row="3" style="display: none;">◀</button>
+        </section>
+
+        <!-- Watch It Again -->
+        <section class="row">
+            <h2 class="row-title">Watch It Again</h2>
+            <div class="row-content" data-row="4">
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/rSPw7tgCH9c6NqICZef4kZjFOQ5.jpg" alt="Breaking Bad" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Breaking Bad</h3>
+                        <p>Continue watching...</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/yJdWduYb2cRbSGPvaR6k8wIrQwL.jpg" alt="Game of Thrones" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Game of Thrones</h3>
+                        <p>Continue watching...</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/5Zv5KmgZzdIvXz2KC3n0MyecSNL.jpg" alt="The Office" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>The Office</h3>
+                        <p>Continue watching...</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/y55oBgf6bVMI7sFNXwJDrSIxPQt.jpg" alt="Friends" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Friends</h3>
+                        <p>Continue watching...</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/u3bZgnGQ9T01sWNhyveQz0wH0Hl.jpg" alt="The Mandalorian" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>The Mandalorian</h3>
+                        <p>Continue watching...</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/pTEFqAjLd5YTsMD6NSUxV6Dq7A6.jpg" alt="House of Cards" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>House of Cards</h3>
+                        <p>Continue watching...</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/l5K9el3c7n7Yb5gcN5QJYHiYrBY.jpg" alt="Narcos" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Narcos</h3>
+                        <p>Continue watching...</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <img src="https://image.tmdb.org/t/p/w500/9jPa6SlUYxPFMVZlEuce4Q5Jfxy.jpg" alt="Ozark" loading="lazy">
+                    <div class="card-overlay">
+                        <h3>Ozark</h3>
+                        <p>Continue watching...</p>
+                    </div>
+                </div>
+            </div>
+            <button class="scroll-btn scroll-right" data-row="4">▶</button>
+            <button class="scroll-btn scroll-left" data-row="4" style="display: none;">◀</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

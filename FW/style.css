@@ -1,0 +1,745 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap');
+
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ################# utility classes ############### */
+.container {
+    max-width: 1200px;
+    width: 90%;
+    margin: auto;
+}
+
+.container-2 {
+    max-width: 1300px;
+    width: 90%;
+    margin: auto;
+}
+
+/* button */
+.btn {
+    display: inline-block;
+    padding: 1em 2em;
+    text-decoration: none;
+    border-radius: 50px;
+    cursor: pointer;
+    outline: none;
+    margin-top: 1em;
+    text-transform: uppercase;
+    font-weight: 500;
+
+}
+
+/* ################# navbar styling ################ */
+/* for desktop mode */
+
+.navbar input[type='checkbox'],
+.navbar .hamburger-lines {
+    display: none;
+}
+
+.navbar {
+    box-shadow: 0px 5px 10px 0px #aaa;
+    position: fixed;
+    width: 100%;
+
+    background: #fff;
+    color: #000;
+    opacity: 0.85;
+    z-index: 999;
+}
+
+.navbar-container {
+    padding: 15px 0px;
+}
+
+
+.menu-items {
+    float: right;
+}
+
+.logo {
+    float: left;
+    font-size: 2rem;
+}
+
+.navbar-container::after {
+    content: ' ';
+    display: block;
+    clear: both;
+}
+
+.menu-items li {
+    list-style: none;
+    display: inline-block;
+}
+
+.menu-items li a {
+    text-decoration: none;
+    margin: 0px 20px;
+    font-size: 1.6rem;
+    color: black;
+    transition: color 0.1s;
+    /* p td tf d */
+}
+
+.menu-items li a:hover {
+    color: #117964;
+}
+
+/* ################ showcase styling ############### */
+.showcase-area {
+    background: url("/IMG/header-image2.jpg");
+    height: 50vh;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.showcase-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    height: 100%;
+}
+
+.main-title {
+    text-transform: uppercase;
+}
+
+.btn-primary {
+    background-color: #16a083;
+    color: #fff;
+}
+.btn-primary:hover {
+    background-color: #0d6653;
+}
+/* ############## about styling ########### */
+#about {
+    background: #f1f1f3;
+    padding: 10em 0em;
+
+}
+
+.about-text h2 {
+    font-size: 3.2rem;
+}
+
+.about-text .small {
+    font-size: 1.6rem;
+    color: #666;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.about-text p {
+    font-size: 1.6rem;
+    color: #555;
+}
+
+
+.about-wrap {
+    /* border:5px solid #117964; */
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.about-img img {
+    display: block;
+    height: 400px;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: right;
+}
+
+.about-text {
+    /* border: 2px solid yellow; */
+    flex: 1 1 400px;
+    /* grow shrink basis */
+    padding: 30px;
+    margin: auto;
+    animation: about-text-animation 1s ease-in-out forwards;
+    transform: translate(-1000px);
+}
+
+@keyframes about-text-animation {
+    from {
+        transform: translate(-1000px);
+    }
+
+    to {
+        transform: translate(0px);
+    }
+
+}
+
+.about-img {
+    /* border: 2px solid red; */
+    flex: 1 1 400px;
+    /* grow shrink basis */
+    padding: 30px;
+    animation: about-img-animation 1s ease-in-out forwards;
+    transform: translate(800px);
+}
+
+@keyframes about-img-animation {
+    from {
+        transform: translate(800px);
+    }
+
+    to {
+        transform: translate(0px);
+    }
+}
+
+
+/* ############## food items styling############  */
+#food-menu {
+    background: #bec1c78a;
+    padding-top: 2em;
+    padding-bottom: 15em;
+}
+
+#food-menu h2 {
+    font-size: 3.2rem;
+    text-align: center;
+    padding: 2em 0em 1em 0em;
+    color: #444;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* ____________________ */
+.food-container {
+    display: flex;
+}
+
+.food-container .food-item {
+    margin: 0px 1em;
+    box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.6);
+}
+
+.img-container img {
+    width: 100%;
+}
+
+.img-container {
+    position: relative;
+    display: block;
+}
+
+/* ______________________ */
+.img-content {
+    text-align: center;
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+
+}
+
+.img-content h3 {
+    font-size: 2rem;
+    color: #fff;
+}
+
+.img-content a {
+    font-size: 1.2rem;
+}
+
+/* _________________________ */
+
+.img-container::after {
+    content: '  ';
+    background: rgba(0, 0, 0, 0.8);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+
+    transform: scaleY(0);
+    transform-origin: 100% 100%;
+
+    transition: all 0.3s ease-in-out;
+}
+
+.img-container:hover::after {
+    transform: scaleY(1);
+}
+
+/* ----------- */
+
+.img-container:hover .img-content {
+    opacity: 1;
+    top: 50%;
+}
+
+/* ---------- resopnsive--------- */
+
+
+
+/* ############## food menu items styling ########### */
+
+#food-menu-item {
+    padding: 4em 0em;
+    background: #e6dfcb8f;
+}
+
+#food-menu-item h2 {
+    font-size: 3.2rem;
+    text-align: center;
+    padding: 2em 0em 1em 0em;
+    color: #444;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* ---------------------- */
+
+.food-menu-item-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.food-menu-item-container .leftflex {
+    display: flex;
+    flex-direction: column;
+}
+
+.food-menu-item-container .rightflex {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ----------- */
+.food-menu-item {
+    display: flex;
+    margin: 4em 0em;
+}
+
+
+
+.img-contain img {
+    display: block;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* _______________ */
+
+.img-cont {
+    margin: auto 2em;
+}
+
+.img-cont h3 {
+    font-size: 2rem;
+    color: #555;
+    margin-bottom: 0.5em;
+}
+
+.img-cont p {
+    font-size: 1.6rem;
+    color: #666;
+    margin-bottom: 0.5em;
+}
+
+.img-cont .price {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #16a083;
+}
+
+/* ################# testimonial styling ############## */
+#testimonial {
+    padding: 6em 0em 12em 0em;
+    background: #f1f1f1;
+}
+
+#testimonial h2 {
+    font-size: 3.2rem;
+    text-align: center;
+    padding: 2em 0em 1em 0em;
+    color: #444;
+    font-weight: 600;
+    text-transform: uppercase;
+
+}
+
+.testimonial-container {
+    display: flex;
+}
+
+/* _________________________________ */
+.testimonial-coustomer {
+    margin: auto 2em;
+    text-align: center;
+}
+
+.testimonial-coustomer .star-rating {
+    color: goldenrod;
+    font-size: 2em;
+    padding-bottom: 0.5em
+}
+
+.testimonial-coustomer .review {
+    font-size: 1.6rem;
+    color: #666;
+    margin-bottom: 0.5em;
+}
+
+.testimonial-coustomer .customer-img {
+    padding: 2em 0em;
+}
+
+.testimonial-coustomer .customer-img img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.testimonial-coustomer .customer-name {
+    font-size: 2rem;
+    color: #555;
+    font-weight: 600;
+}
+
+
+/* ################# contact form ############## */
+#contact {
+    padding: 5em 0em 15em 0em;
+    background: #c8cecc99;
+}
+
+.contact-us {
+    display: flex;
+    /* margin: 0em 1em; */
+    /* justify-content: space-between; */
+}
+
+#contact h2 {
+    font-size: 3.2rem;
+    text-align: center;
+    padding: 2em 0em 1em 0em;
+    color: #444;
+    font-weight: 600;
+    text-transform: uppercase;
+
+}
+
+.contact-img {
+    margin: 0 2em;
+    width: 60%;
+}
+
+.contact-img img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    justify-content: space-around;
+    margin: 0em 2em;
+}
+
+.contact-form input {
+    padding: 0.5em;
+    border: 2px solid #16a083;
+    border-radius: 0.5em;
+    margin: 0.5em 0em;
+}
+
+.submit-button {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.contact-form textarea {
+    width: 100%;
+    padding: 0.5em;
+    border: 2px solid #16a083;
+    border-radius: 0.5em;
+    margin: 0.5em 0em;
+
+}
+
+/* ########### footer ############# */
+.footer h2 {
+    text-align: center;
+    font-size: 1.6rem;
+    padding: 4rem;
+    color: #fff;
+    font-weight: 400;
+    background-color: #444;
+}
+
+
+/* ############## media query ############### */
+@media (max-width:812px) {
+    html {
+        font-size: 50%;
+    }
+
+    .navbar-container {
+        position: relative;
+        height: 64px;
+    }
+
+    .navbar-container .menu-items,
+    .navbar-container .logo {
+        float: none;
+    }
+
+    .navbar-container .logo {
+        position: absolute;
+        top: 15px;
+        right: 30px;
+    }
+
+    .navbar input[type='checkbox'],
+    .navbar .hamburger-lines {
+        display: block;
+    }
+
+
+    /* ------------------------ */
+    .navbar .hamburger-lines {
+        display: block;
+        width: 40px;
+        height: 32px;
+        position: absolute;
+        top: 14px;
+        left: 10px;
+        z-index: 4;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .navbar .hamburger-lines .line {
+        display: block;
+        width: 100%;
+        height: 5px;
+        background-color: #333;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border-radius: 10px;
+    }
+
+    .navbar .hamburger-lines .line1 {
+        transform-origin: 0% 0%;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .navbar .hamburger-lines .line2 {
+        transition: transform 0.2s ease-in-out;
+    }
+
+    .navbar .hamburger-lines .line3 {
+        transform-origin: 0% 100%;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .navbar-container input[type="checkbox"]:checked~.hamburger-lines .line1 {
+        transform: rotate(45deg);
+    }
+
+    .navbar-container input[type="checkbox"]:checked~.hamburger-lines .line2 {
+        transform: scaleY(0);
+    }
+
+    .navbar-container input[type="checkbox"]:checked~.hamburger-lines .line3 {
+        transform: rotate(-45deg);
+    }
+
+
+    /* __________________________ */
+    .navbar input[type='checkbox'] {
+        width: 40px;
+        height: 40px;
+        position: absolute;
+        top: 12px;
+        left: 10px;
+        z-index: 5;
+        opacity: 0;
+    }
+
+    .navbar-container .menu-items {
+
+        background-color: #fff;
+        font-size: 2rem;
+        height: 100vh;
+        max-width: 300px;
+        display: flex;
+        flex-direction: column;
+        transform: translateX(-150%);
+        transition: transform 0.4s ease;
+        margin-left: -40px;
+        margin-top: -15px;
+        padding-left: 50px;
+        padding-top: 80px;
+        box-shadow: 0px 5px 10px 0px #aaa;
+
+    }
+
+    /* .navbar-container .menu-items li {
+        padding: 20px 0px;
+    } */
+
+    .navbar-container .menu-items li a {
+        font-size: 2rem;
+        width: 300px;
+        display: block;
+        padding: 20px 3em;
+        margin: 0px -50px;
+    }
+
+    div.navbar-container ul.menu-items li a:hover {
+        background-color: #16a083;
+        color: #000;
+        
+    }
+
+    /* ______________________________ */
+    .navbar-container input[type="checkbox"]:checked~.menu-items {
+        transform: translateX(0);
+    }
+
+    
+    
+    /* __________________________________ */
+    .img-contain img {
+        width: 125px;
+        height: 125px;
+    }
+    .img-cont .price {
+        display: block;
+    }
+    .food-menu-item-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    /* ________________________________ */
+    .testimonial-coustomer .customer-img img {
+        width: 125px;
+        height: 125px;
+    }
+    .testimonial-container {
+        flex-wrap: wrap;
+    }
+
+    
+
+
+    /* _____________________________________ */
+    .contact-img {
+        width: 50%;
+    }
+    .contact-form {
+        width: 50%;
+    }
+    
+
+}
+
+@media (max-width:500px) {
+    html{
+        font-size: 50%;
+    }
+    /* ______________________________ */
+    .img-content h3,
+    .img-content a{
+        font-size: 90%;
+    }
+    /* ____________________________ */
+    .testimonial-coustomer .customer-img img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .testimonial-container {
+        flex-wrap: wrap;
+    }
+    /* _______________________ */
+    .food-menu-item-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    /* ___________________________ */
+
+    .contact-us {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .contact-img {
+        display: none;
+    }
+
+    .contact-form {
+        width: 80%;
+    }
+
+
+
+
+}
+
+@media(max-width:300px) {
+    .about-img {
+        display: none;
+    }
+
+    /* ____________ */
+    .img-cont p{
+        display: none;
+    }
+
+    /* _______________ */
+    .contact-img {
+        display: none;
+    }
+    
+}
+
+/* ############# landscape mode ########### */
+   @media (orientation: landscape) and (max-height: 500px){
+    .showcase-area{
+        height: 50vmax;
+    }
+   }

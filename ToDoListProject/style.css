@@ -1,0 +1,268 @@
+/* ========== GLOBAL RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  /* 1rem = 10px */
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  color: #fff;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ========== HEADER & CONTAINER ========== */
+header {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: url() center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  overflow: visible;
+}
+
+/* Overlay layer */
+header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 0;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 700px;
+  min-height: 50vh;
+  overflow-y: auto;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 2rem;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Heading */
+.heading {
+  font-size: 3.2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #fff;
+}
+
+/* ========== INPUT AREA ========== */
+.form-todo {
+  width: 100%;
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  align-items: center;
+}
+
+.form-todo input[type="text"] {
+  flex: 1;
+  padding: 1.2rem 1.5rem;
+  font-size: 1.6rem;
+  border-radius: 0.8rem;
+  border: none;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.form-todo input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.form-todo input[type="text"]:focus {
+  background-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+/* Button (fixed alignment) */
+.form-todo .btn {
+  flex: 0 0 auto;
+  padding: 1.2rem 2.5rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #00bcd4, #2196f3);
+  border: none;
+  border-radius: 0.8rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form-todo .btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #03a9f4, #0288d1);
+}
+
+/* ========== TASK LIST CONTAINER ========== */
+.newTaskContainer {
+  width: 100%;
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  border-radius: 1rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+.newTaskContainer::-webkit-scrollbar {
+  width: 6px;
+}
+
+.newTaskContainer::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+/* ========== TASK ITEMS ========== */
+.work {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 0;
+  margin: 0;
+}
+
+.work li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.12);
+  border-radius: 1rem;
+  padding: 1.2rem 1.5rem;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.work li:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+  transform: scale(1.02);
+}
+
+.work li span {
+  font-size: 1.6rem;
+  color: #fff;
+  flex: 1;
+  word-break: break-word;
+}
+
+/* Buttons inside task */
+.doneDelete {
+  display: flex;
+  gap: 1rem;
+}
+
+.doneDelete button {
+  padding: 0.6rem 1.2rem;
+  font-size: 1.4rem;
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.doneDelete .done {
+  background-color: #4caf50;
+}
+
+.doneDelete .done:hover {
+  background-color: #43a047;
+}
+
+.doneDelete .delete {
+  background-color: #f44336;
+}
+
+.doneDelete .delete:hover {
+  background-color: #e53935;
+}
+
+/* Completed task visual */
+.work li.done-task span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* ========== RESPONSIVENESS ========== */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+    padding: 2rem;
+  }
+
+  .heading {
+    font-size: 2.6rem;
+  }
+
+  .work li span {
+    font-size: 1.4rem;
+  }
+
+  .doneDelete button {
+    font-size: 1.2rem;
+    padding: 0.5rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 56.25%;
+  }
+
+  .heading {
+    font-size: 2.2rem;
+  }
+
+  .form-todo {
+    flex-direction: column;
+  }
+
+  .form-todo .btn {
+    width: 100%;
+  }
+
+  .work li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .doneDelete {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
